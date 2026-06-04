@@ -1,0 +1,32 @@
+# Virtual environments
+venv/
+**/venv/
+.venv/
+.venv-*/
+
+# Python cache and packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
+env/
+
+# macOS
+.DS_Store
+
+# logs
+logs/
+
+# models and outputs
+models/
+visualizations/
